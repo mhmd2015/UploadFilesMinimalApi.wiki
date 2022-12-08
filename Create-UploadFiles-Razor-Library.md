@@ -35,7 +35,7 @@ In designing the component will add some [Parameters] but will not use it in thi
 
 [[https://raw.githubusercontent.com/mhmd2015/UploadFilesMinimalApi/master/Images/7.png]]
 
-Then its important to create a simple custom file structure for uploading the files to the Minimal API,
+Then its important to create a simple custom file class for uploading the files to the Minimal API,
 
 The reason is to control the content in the time of uploading and receiving the in the API.
 
@@ -43,7 +43,7 @@ The FileName, the content, and the Id if required in my Blog project:
 
 [[https://raw.githubusercontent.com/mhmd2015/UploadFilesMinimalApi/master/Images/8.png]]
 
-Then will define a list of **IBrowserFile** to handle the files that been selected:
+Then will define a list of **IBrowserFile** to handle the files that will be selected:
 
 [[https://raw.githubusercontent.com/mhmd2015/UploadFilesMinimalApi/master/Images/9.png]]
 
